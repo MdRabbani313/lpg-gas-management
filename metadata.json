@@ -1,0 +1,6 @@
+{
+  "name": "EVD Gas flow",
+  "description": "EVD Gas flow - Commercial LPG cylinder inventory management, party outstanding ledger, vehicle loading transfers, billing with GST invoices, and delivery tracking portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
